@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen" data-halaman="kedua" data-judul="Pesanan">
+    <main class="lg:ml-64 px-4 lg:px-8 pt-6 lg:pt-8 pb-28 lg:pb-12">
+        <div class="mx-auto max-w-6xl">
+            <div class="items-start gap-6 xl:flex">
+                <div class="min-w-0 flex-1">
+                    <label class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">search</span>
+                        <input id="searchInput" type="search" class="input" placeholder="Cari menu favorit..." aria-label="Cari menu">
+                    </label>
+                    <div class="mt-4 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Kategori menu">
+                        <button type="button" class="chip" data-kategori="semua" aria-pressed="true">Semua</button>
+                        <button type="button" class="chip" data-kategori="makanan" aria-pressed="false">Makanan</button>
+                        <button type="button" class="chip" data-kategori="minuman" aria-pressed="false">Minuman</button>
+                    </div>
+                    <section class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3">
+                        <article class="menu-item kartu flex overflow-hidden sm:flex-col" data-kategori="makanan" data-nama="Nasi Ayam Geprek" data-harga="15000">
+                            <img src="assets/ayam-geprek.webp" alt="Nasi Ayam Geprek" class="w-28 flex-none self-stretch object-contain bg-white sm:h-44 sm:w-full">
+                            <div class="flex flex-1 flex-col p-4">
+                                <h3 class="text-xl font-bold">Nasi Ayam Geprek</h3>
+                                <p class="mt-1 text-sm text-pudar">Nasi putih dengan ayam krispi sambal bawang.</p>
+                                <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
+                                    <span class="judul text-xl font-extrabold text-navy">Rp 15.000</span>
+                                    <button type="button" class="btn btn-kuning btn-tambah"><span class="material-symbols-outlined " aria-hidden="true">add</span>Tambah</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="menu-item kartu flex overflow-hidden sm:flex-col" data-kategori="minuman" data-nama="Es Teh Manis" data-harga="5000">
+                            <img src="assets/es-teh.png" alt="Es Teh Manis" class="w-28 flex-none self-stretch object-contain bg-[#ededed] sm:h-44 sm:w-full">
+                            <div class="flex flex-1 flex-col p-4">
+                                <h3 class="text-xl font-bold">Es Teh Manis</h3>
+                                <p class="mt-1 text-sm text-pudar">Teh manis dingin segar dengan es kristal.</p>
+                                <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
+                                    <span class="judul text-xl font-extrabold text-navy">Rp 5.000</span>
+                                    <button type="button" class="btn btn-kuning btn-tambah"><span class="material-symbols-outlined " aria-hidden="true">add</span>Tambah</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="menu-item kartu flex overflow-hidden sm:flex-col" data-kategori="makanan" data-nama="Mie Ayam" data-harga="12000">
+                            <img src="assets/mie-ayam.webp" alt="Mie Ayam" class="w-28 flex-none self-stretch object-cover bg-black sm:h-44 sm:w-full">
+                            <div class="flex flex-1 flex-col p-4">
+                                <h3 class="text-xl font-bold">Mie Ayam</h3>
+                                <p class="mt-1 text-sm text-pudar">Mie ayam dengan topping sayur dan ayam kecap.</p>
+                                <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
+                                    <span class="judul text-xl font-extrabold text-navy">Rp 12.000</span>
+                                    <button type="button" class="btn btn-kuning btn-tambah"><span class="material-symbols-outlined " aria-hidden="true">add</span>Tambah</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="menu-item kartu flex overflow-hidden sm:flex-col" data-kategori="minuman" data-nama="Le Mineral" data-harga="4000">
+                            <img src="assets/mineral.jpg" alt="Le Mineral" class="w-28 flex-none self-stretch object-contain bg-white sm:h-44 sm:w-full">
+                            <div class="flex flex-1 flex-col p-4">
+                                <h3 class="text-xl font-bold">Le Mineral</h3>
+                                <p class="mt-1 text-sm text-pudar">Air mineral dingin dan segar.</p>
+                                <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
+                                    <span class="judul text-xl font-extrabold text-navy">Rp 4.000</span>
+                                    <button type="button" class="btn btn-kuning btn-tambah"><span class="material-symbols-outlined " aria-hidden="true">add</span>Tambah</button>
+                                </div>
+                            </div>
+                        </article>
+                    </section>
+                    <p id="menuKosong" class="kartu mt-4 p-8 text-center text-pudar" hidden>Menu tidak ditemukan. Coba kata kunci atau kategori lain.</p>
+                </div>
+
+                <!-- Keranjang: panel di layar lebar, laci di layar kecil -->
+                <aside id="keranjang" class="fixed inset-x-3 bottom-20 z-30 lg:bottom-5 lg:left-auto lg:right-5 lg:w-96 xl:sticky xl:top-20 xl:bottom-auto xl:right-auto xl:w-80 xl:flex-none" aria-label="Keranjang">
+                    <button type="button" id="btnBukaKeranjang" class="btn btn-utama w-full !justify-between shadow-xl xl:!hidden" aria-expanded="false">
+                        <span id="ringkasKeranjang"></span><span class="flex items-center gap-1">Keranjang <span class="material-symbols-outlined " aria-hidden="true">expand_less</span></span>
+                    </button>
+                    <div id="isiKeranjang" class="nota mt-2 hidden p-5 xl:mt-0 xl:block">
+                        <div class="flex items-baseline justify-between">
+                            <h2 class="text-2xl font-bold text-navy">Keranjang</h2>
+                            <span id="cartJumlah" class="text-sm font-semibold text-pudar"></span>
+                        </div>
+                        <ul id="cartMenu" class="putus mt-3 max-h-[38vh] overflow-y-auto"></ul>
+                        <div class="putus flex justify-between py-3 text-lg font-bold"><span>Total</span><span id="cartHarga"></span></div>
+                        <a id="btnCheckout" href="CekStatus.html" class="btn btn-kuning w-full">Checkout</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/pesanan.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen" data-halaman="beranda" data-judul="Beranda">
+    <main class="lg:ml-64 px-4 lg:px-8 pt-6 lg:pt-8 pb-28 lg:pb-12">
+        <div class="mx-auto max-w-6xl">
+            <section class="latar-navy flex flex-col items-start gap-4 rounded-3xl p-6 text-white md:flex-row md:items-center md:justify-between md:p-8">
+                <div>
+                    <h1 id="sapaan" class="text-3xl font-extrabold md:text-4xl">Halo, Penjual</h1>
+                    <p class="mt-1 text-blue-100">Ini kondisi kantin Anda sekarang.</p>
+                </div>
+                <a href="OperasionalPenjual.html" class="btn btn-kuning"><span class="material-symbols-outlined " aria-hidden="true">store</span>Kelola pesanan</a>
+            </section>
+
+            <h2 class="mb-3 mt-8 text-2xl font-bold">Ringkasan penjualan</h2>
+            <div class="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+                <div class="kartu p-4 md:p-5">
+                    <div class="flex items-center justify-between gap-2 text-sm font-semibold text-pudar">Total pesanan<span class="status status-dibuat"><span class="material-symbols-outlined !text-base" aria-hidden="true">receipt_long</span></span></div>
+                    <p id="jumlahTotal" class="judul mt-1 text-4xl font-extrabold text-navy">0</p>
+                </div>
+                <div class="kartu p-4 md:p-5">
+                    <div class="flex items-center justify-between gap-2 text-sm font-semibold text-pudar">Pending<span class="status status-diproses"><span class="material-symbols-outlined !text-base" aria-hidden="true">hourglass_top</span></span></div>
+                    <p id="jumlahPending" class="judul mt-1 text-4xl font-extrabold text-navy">0</p>
+                </div>
+                <div class="kartu p-4 md:p-5">
+                    <div class="flex items-center justify-between gap-2 text-sm font-semibold text-pudar">Diproses<span class="status status-diproses"><span class="material-symbols-outlined !text-base" aria-hidden="true">skillet</span></span></div>
+                    <p id="jumlahDiproses" class="judul mt-1 text-4xl font-extrabold text-navy">0</p>
+                </div>
+                <div class="kartu p-4 md:p-5">
+                    <div class="flex items-center justify-between gap-2 text-sm font-semibold text-pudar">Selesai<span class="status status-selesai"><span class="material-symbols-outlined !text-base" aria-hidden="true">check_circle</span></span></div>
+                    <p id="jumlahSelesai" class="judul mt-1 text-4xl font-extrabold text-navy">0</p>
+                </div>
+            </div>
+
+            <h2 class="mb-3 mt-8 text-2xl font-bold">Status pesanan</h2>
+            <div id="pesananTerbaru"></div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/dashboardPenjual.js"></script>
+</body>
+</html>

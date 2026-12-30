@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operasional - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen" data-halaman="kedua" data-judul="Operasional">
+    <main class="lg:ml-64 px-4 lg:px-8 pt-6 lg:pt-8 pb-28 lg:pb-12">
+        <div class="mx-auto max-w-6xl">
+            <h1 class="text-3xl font-extrabold text-navy">Kelola pesanan masuk</h1>
+            <label class="kolom mt-4">
+                <span class="material-symbols-outlined " aria-hidden="true">search</span>
+                <input id="searchInput" type="search" class="input" placeholder="Cari nomor pesanan..." aria-label="Cari nomor pesanan">
+            </label>
+            <div class="mt-4 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Filter status"><button type="button" class="chip" data-status="semua" aria-pressed="true">Semua</button><button type="button" class="chip" data-status="diproses" aria-pressed="false">Diproses</button><button type="button" class="chip" data-status="selesai" aria-pressed="false">Selesai</button><button type="button" class="chip" data-status="batal" aria-pressed="false">Batal</button></div>
+            <section id="orderList" class="mt-5 grid items-start gap-5 md:grid-cols-2 xl:grid-cols-3"></section>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/operasional.js"></script>
+</body>
+</html>

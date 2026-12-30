@@ -1,0 +1,112 @@
+/* =====================================================
+   KANTIN HUNGRY - gaya bersama semua halaman
+   ===================================================== */
+:root {
+    --navy: #0A2556;
+    --kuning: #FEBF1C;
+    --sambal: #C2362B;
+    --daun: #1D7A4C;
+    --tinta: #16213A;
+    --pudar: #5B6478;
+    --latar: #F2F5FB;
+    --garis: #DDE2EE;
+}
+
+body { font-family: "Plus Jakarta Sans", sans-serif; color: var(--tinta); background: var(--latar); }
+h1, h2, h3, .judul { font-family: "Baloo 2", sans-serif; line-height: 1.15; }
+.material-symbols-outlined { font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24; }
+.isi { font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24; }
+:focus-visible { outline: 3px solid var(--kuning); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+/* ---------- Tombol ---------- */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 3rem; padding: 0 1.4rem; border-radius: 99px; font-weight: 700;
+    transition: background-color .15s, transform .1s;
+}
+.btn:active { transform: scale(.97); }
+.btn-utama { background: var(--navy); color: #fff; }
+.btn-utama:hover { background: #14336f; }
+.btn-kuning { background: var(--kuning); color: var(--navy); }
+.btn-kuning:hover { background: #ffcb45; }
+.btn-garis { border: 1.5px solid var(--garis); background: #fff; color: var(--navy); }
+.btn-garis:hover { border-color: var(--navy); }
+.btn-bahaya { border: 1.5px solid #f0c3bf; background: #fff; color: var(--sambal); }
+.btn-bahaya:hover { background: #fdf0ef; }
+.btn-ikon { min-height: 2.75rem; width: 2.75rem; padding: 0; flex: none; }
+
+/* ---------- Form ---------- */
+.label { display: block; margin-bottom: .35rem; font-size: .875rem; font-weight: 600; }
+.kolom { position: relative; display: block; }
+.kolom > .material-symbols-outlined {
+    z-index: 1; position: absolute; left: 1.2rem; top: 50%; translate: 0 -50%; color: var(--pudar); pointer-events: none;
+}
+.input {
+    appearance: none; width: 100%; height: 3.5rem; padding: 0 1.25rem;
+    border: 2px solid transparent; border-radius: 99px;
+    background-color: #EDF1FA; color: var(--tinta); font-weight: 500;
+    transition: background-color .15s, border-color .15s, box-shadow .15s;
+}
+.input::placeholder { color: #7B849A; font-weight: 400; }
+.input:hover { background-color: #E6ECF8; }
+.input:focus, .input:focus-visible {
+    outline: none; background-color: #fff;
+    border-color: var(--navy); box-shadow: 0 0 0 4px rgba(254,191,28,.45);
+}
+.input[readonly] { background-color: var(--latar); border-color: transparent; box-shadow: none; cursor: default; }
+select.input {
+    padding-right: 3rem; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%230A2556' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 1.25rem center;
+}
+.kolom:focus-within > .material-symbols-outlined { color: var(--navy); }
+.kolom > .material-symbols-outlined ~ .input { padding-left: 3.4rem; }
+.input-sandi { padding-right: 3.25rem; }
+.mata { position: absolute; right: .5rem; top: 50%; translate: 0 -50%; width: 2.5rem; height: 2.5rem; color: var(--pudar); }
+
+/* ---------- Kartu & label status ---------- */
+.kartu { background: #fff; border: 1px solid var(--garis); border-radius: 1.25rem; }
+.status { display: inline-flex; width: fit-content; padding: .25rem .75rem; border-radius: 99px; font-size: .75rem; font-weight: 700; white-space: nowrap; }
+.status-dibuat   { background: #E3ECFF; color: #1F47A8; }
+.status-diproses { background: #FFF0C7; color: #805600; }
+.status-selesai  { background: #DDF3E7; color: var(--daun); }
+.status-batal    { background: #FBE3E1; color: var(--sambal); }
+
+/* ---------- Nota (elemen khas Kantin Hungry) ---------- */
+.nota { position: relative; background: #fff; border-radius: 1.25rem 1.25rem 0 0; filter: drop-shadow(0 6px 18px rgba(10,37,86,.10)); }
+.nota::after {           /* tepi sobekan kertas */
+    content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px;
+    background: conic-gradient(from -45deg at bottom, #0000, #fff 1deg 89deg, #0000 90deg) 50% / 16px 100%;
+}
+.putus { border-top: 2px dashed var(--garis); }
+
+/* ---------- Navigasi ---------- */
+.menu-samping { display: flex; align-items: center; gap: .8rem; padding: .8rem 1rem; border-radius: .9rem; color: #c9d4ee; font-weight: 600; }
+.menu-samping:hover { background: rgba(255,255,255,.08); color: #fff; }
+.menu-samping[aria-current="page"] { background: var(--kuning); color: var(--navy); }
+.menu-bawah { flex: 1; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .5rem 0; font-size: .7rem; font-weight: 600; color: var(--pudar); }
+.menu-bawah .material-symbols-outlined { padding: .1rem 1rem; border-radius: 99px; }
+.menu-bawah[aria-current="page"] { color: var(--navy); }
+.menu-bawah[aria-current="page"] .material-symbols-outlined { background: var(--kuning); font-variation-settings: "FILL" 1; }
+
+/* ---------- Tab / chip filter ---------- */
+.chip { padding: .55rem 1.2rem; border-radius: 99px; border: 1.5px solid var(--garis); background: #fff; font-weight: 600; font-size: .875rem; white-space: nowrap; }
+.chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* ---------- Halaman masuk & daftar ---------- */
+.latar-navy { background: radial-gradient(circle at 20% 15%, #17397d 0, var(--navy) 55%); }
+
+/* ---------- Pemberitahuan ---------- */
+.toast {
+    position: fixed; z-index: 100; top: 1rem; left: 50%; translate: -50% 0;
+    width: max-content; max-width: calc(100% - 2rem); padding: .85rem 1.25rem;
+    border-radius: .9rem; background: var(--tinta); color: #fff; font-weight: 600; font-size: .9rem;
+    box-shadow: 0 10px 30px rgba(10,37,86,.25); border-left: 6px solid var(--kuning);
+}
+.toast.gagal { border-left-color: #ff6b5e; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Kotak pencarian yang berdiri di atas latar halaman: putih dengan bayangan lembut */
+main label.kolom .input:not(:focus) { background-color: #fff; box-shadow: 0 4px 16px rgba(10,37,86,.09); }

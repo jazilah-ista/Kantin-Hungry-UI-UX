@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="latar-navy min-h-screen">
+    <main class="mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-4 py-8 lg:grid-cols-[2fr_3fr]">
+        <section class="hidden text-center text-white lg:block">
+            <img src="assets/logo.png" alt="Logo Kantin Hungry" class="mx-auto w-full max-w-sm">
+            <p class="mx-auto max-w-sm text-lg text-blue-100">Daftarkan akun Anda dan mulai menikmati pengalaman memesan makanan dengan cepat dan mudah.</p>
+        </section>
+
+        <section class="mx-auto w-full max-w-xl rounded-3xl bg-white p-6 shadow-2xl md:p-9">
+            <div class="flex items-center gap-2">
+                <a href="login.html" class="btn btn-ikon btn-garis lg:hidden" aria-label="Kembali ke halaman masuk"><span class="material-symbols-outlined " aria-hidden="true">arrow_back</span></a>
+                <h1 class="text-3xl font-bold text-navy">Daftar Akun</h1>
+            </div>
+            <p class="mt-2 text-pudar">Lengkapi data diri Anda untuk mulai memesan makanan di Kantin Hungry.</p>
+
+            <form id="formDaftar" class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+                <div class="sm:col-span-2">
+                <div>
+                    <label class="label" for="nama">Nama lengkap</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">person</span>
+                        <input class="input" id="nama" type="text" placeholder="Masukkan nama lengkap" autocomplete="name">
+                    </span>
+                </div>
+                </div>
+                <div>
+                    <label class="label" for="email">Email</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">mail</span>
+                        <input class="input" id="email" type="email" placeholder="nama@email.com" autocomplete="email">
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="telepon">Nomor telepon</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">call</span>
+                        <input class="input" id="telepon" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel">
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="password">Password</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">lock</span>
+                        <input class="input input-sandi" id="password" type="password" placeholder="••••••••" autocomplete="new-password">
+                        <button type="button" class="mata" data-mata="password" aria-label="Tampilkan password"><span class="material-symbols-outlined " aria-hidden="true">visibility</span></button>
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="konfirmasiPassword">Konfirmasi password</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">lock</span>
+                        <input class="input input-sandi" id="konfirmasiPassword" type="password" placeholder="••••••••" autocomplete="new-password">
+                        <button type="button" class="mata" data-mata="konfirmasiPassword" aria-label="Tampilkan password"><span class="material-symbols-outlined " aria-hidden="true">visibility</span></button>
+                    </span>
+                </div>
+                <div class="sm:col-span-2">
+                    <label class="label" for="role">Role</label>
+                    <select id="role" class="input">
+                        <option value="" disabled selected>Pilih role</option>
+                        <option value="admin">Admin</option>
+                        <option value="penjual">Penjual</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-utama sm:col-span-2 mt-2">Daftar</button>
+            </form>
+
+            <p class="mt-6 text-center text-pudar">Sudah memiliki akun?
+                <a href="login.html" class="font-bold text-navy underline decoration-kuning decoration-4 underline-offset-4">Masuk di sini</a></p>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/daftar.js"></script>
+</body>
+</html>

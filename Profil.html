@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen" data-halaman="akun" data-judul="Profil Saya">
+    <main class="lg:ml-64 px-4 lg:px-8 pt-6 lg:pt-8 pb-28 lg:pb-12">
+        <div class="mx-auto max-w-6xl">
+            <div class="mx-auto max-w-3xl space-y-5">
+                <section class="latar-navy flex flex-col items-center gap-4 rounded-3xl p-6 text-center text-white sm:flex-row sm:text-left md:p-8">
+                    <div class="relative flex-none">
+                        <img id="profileImage" src="" alt="Foto profil" class="h-28 w-28 rounded-full border-4 border-kuning bg-white object-cover">
+                        <input type="file" id="uploadFoto" accept="image/*" hidden>
+                        <button type="button" id="btnTambahFoto" class="btn btn-kuning btn-ikon absolute -bottom-1 -right-1 !rounded-full" aria-label="Ganti foto profil"><span class="material-symbols-outlined " aria-hidden="true">photo_camera</span></button>
+                    </div>
+                    <div class="min-w-0 break-words">
+                        <h1 id="namaUser" class="text-3xl font-extrabold"></h1>
+                        <p id="emailUser" class="text-blue-100"></p>
+                    </div>
+                </section>
+
+                <section class="kartu p-6 md:p-8">
+                    <h2 class="mb-4 text-2xl font-bold">Informasi akun</h2>
+                    <div class="grid gap-4 md:grid-cols-2">
+                <div>
+                    <label class="label" for="inputNama">Nama lengkap</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">person</span>
+                        <input class="input" id="inputNama" type="text" placeholder="" readonly>
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="inputEmail">Email</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">mail</span>
+                        <input class="input" id="inputEmail" type="text" placeholder="" readonly>
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="inputTelepon">No. telepon</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">call</span>
+                        <input class="input" id="inputTelepon" type="text" placeholder="" readonly>
+                    </span>
+                </div>
+                    </div>
+                </section>
+
+                <form id="formPassword" class="kartu p-6 md:p-8">
+                    <h2 class="mb-4 text-2xl font-bold">Ganti password</h2>
+                    <div class="flex flex-col gap-3 md:flex-row md:items-end">
+                        <div class="flex-1">
+                <div>
+                    <label class="label" for="passwordBaru">Password baru</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">lock</span>
+                        <input class="input input-sandi" id="passwordBaru" type="password" placeholder="••••••••" autocomplete="new-password">
+                        <button type="button" class="mata" data-mata="passwordBaru" aria-label="Tampilkan password"><span class="material-symbols-outlined " aria-hidden="true">visibility</span></button>
+                    </span>
+                </div>
+                        </div>
+                        <button type="submit" class="btn btn-utama">Simpan Password</button>
+                    </div>
+                </form>
+
+                <button type="button" id="btnLogout" class="btn btn-bahaya w-full"><span class="material-symbols-outlined " aria-hidden="true">logout</span>Keluar Akun</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/profil.js"></script>
+</body>
+</html>

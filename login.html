@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="latar-navy min-h-screen">
+    <main class="mx-auto grid min-h-screen max-w-6xl items-center gap-6 px-5 py-8 lg:grid-cols-2 lg:gap-16">
+        <section class="text-center text-white">
+            <img src="assets/logo.png" alt="Logo Kantin Hungry" class="mx-auto -my-6 w-64 lg:w-[28rem]">
+            <h1 class="mt-4 text-3xl font-extrabold lg:text-4xl">Lapar? Pesan dulu, ambil kalau sudah siap.</h1>
+        </section>
+
+        <section class="mx-auto w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl md:p-9">
+            <h2 class="text-3xl font-bold text-navy">Selamat datang</h2>
+            <p class="mt-1 text-pudar">Masuk untuk melanjutkan.</p>
+
+            <form id="formMasuk" class="mt-6 space-y-4">
+                <div>
+                    <label class="label" for="email">Email</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">mail</span>
+                        <input class="input" id="email" type="email" placeholder="nama@email.com" required autocomplete="email">
+                    </span>
+                </div>
+                <div>
+                    <label class="label" for="password">Password</label>
+                    <span class="kolom">
+                        <span class="material-symbols-outlined " aria-hidden="true">lock</span>
+                        <input class="input input-sandi" id="password" type="password" placeholder="••••••••" required autocomplete="current-password">
+                        <button type="button" class="mata" data-mata="password" aria-label="Tampilkan password"><span class="material-symbols-outlined " aria-hidden="true">visibility</span></button>
+                    </span>
+                </div>
+                <p class="text-right"><button type="button" id="btnLupa" class="text-sm font-semibold text-navy hover:underline">Lupa password?</button></p>
+                <button type="submit" class="btn btn-kuning w-full">Masuk</button>
+            </form>
+
+            <p class="mt-6 text-center text-pudar">Belum punya akun?
+                <a href="DaftarAkun.html" class="font-bold text-navy underline decoration-kuning decoration-4 underline-offset-4">Daftar di sini</a></p>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

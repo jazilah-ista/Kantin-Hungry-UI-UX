@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Status Pesanan - Kantin Hungry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=block">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen" data-halaman="status" data-judul="Cek Status Pesanan">
+    <main class="lg:ml-64 px-4 lg:px-8 pt-6 lg:pt-8 pb-28 lg:pb-12">
+        <div class="mx-auto max-w-6xl">
+            <div class="mx-auto max-w-4xl">
+                <form id="formCek" class="flex flex-col gap-3 sm:flex-row">
+                    <label class="kolom flex-1">
+                        <span class="material-symbols-outlined " aria-hidden="true">tag</span>
+                        <input id="nomorPesanan" class="input" placeholder="Contoh: #KH-9921" aria-label="Nomor pesanan">
+                    </label>
+                    <button type="submit" class="btn btn-utama">Cek Status</button>
+                </form>
+
+                <div class="mt-6 grid items-start gap-6 md:grid-cols-2">
+                    <section class="nota p-6">
+                        <p class="text-sm font-semibold text-pudar">Nomor pesanan</p>
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h1 id="nomorNota" class="text-4xl font-extrabold text-navy"></h1>
+                            <span id="labelStatus"></span>
+                        </div>
+                        <ul id="listPesanan" class="putus mt-4"></ul>
+                        <div class="putus flex justify-between pt-3 text-lg font-bold" id="barisTotal" hidden><span>Total harga</span><span id="totalHarga"></span></div>
+                        <p id="petunjukNota" class="putus pt-4 text-pudar">Tekan “Cek Status” untuk melihat rincian pesanan.</p>
+                    </section>
+
+                    <section class="kartu p-6">
+                        <h2 class="text-2xl font-bold">Perjalanan pesanan</h2>
+                        <p id="petunjukPenjual" class="mt-1 text-sm text-pudar" hidden>Tekan salah satu tahap untuk mengubah status.</p>
+                        <ol id="timeline" class="mt-5"></ol>
+                        <div id="pesanDibatalkan" class="mt-4 flex gap-3 rounded-2xl bg-red-50 p-4 text-sambal" hidden>
+                            <span class="material-symbols-outlined " aria-hidden="true">cancel</span>
+                            <p><b>Pesanan dibatalkan.</b><br><span class="text-sm">Maaf, pesanan ini telah dibatalkan oleh pihak kantin.</span></p>
+                        </div>
+                        <button type="button" id="btnBatal" class="btn btn-bahaya mt-4 w-full" hidden>Batalkan pesanan ini</button>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/cekStatus.js"></script>
+</body>
+</html>
